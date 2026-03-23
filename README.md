@@ -1,2 +1,15 @@
-# Bank-System-OOP
-A Complete bank mangement system built using Object-Oriented Programming in C++. The project demonstrates core OOP concepts such as classes, enacapsulation, and modular design while handling multiple users, transaction, and account management features.
+# Bank System (OOP - C++)
+
+## Description
+A bank management system developed using Object-Oriented Programming in C++. The project simulates real-world banking operations and demonstrates OOP concepts such as classes, encapsulation, and modular design.
+
+## Features
+- Create and manage bank accounts
+- Deposit and withdraw money
+- View account details
+- Multiple users handling
+- Input validation
+
+## Technologies
+- C++
+- Object-Oriented Programming (OOP)
